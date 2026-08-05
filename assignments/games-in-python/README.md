@@ -1,19 +1,34 @@
 
-# 🎮 Desafio: Jogo da Forca
+# 📘 Atividade: Jogo da Forca
 
-Construa o clássico jogo de adivinhar palavras usando strings, loops e entrada de dados do usuário em Python.
+## 🎯 Objetivo
 
-## 🎯 O Que Você Vai Construir
+Crie um jogo da Forca em Python que permita ao jogador adivinhar uma palavra secreta letra por letra. A atividade reforça o uso de strings, loops, condicionais e entrada de usuário.
 
-Crie um jogo da Forca onde os jogadores adivinham letras para revelar uma palavra oculta antes de esgotar as tentativas.
+## 📝 Tarefas
 
-**Habilidades praticadas:** Manipulação de strings, loops, condicionais, seleção aleatória
+### 🛠️ Implementar o jogo principal
 
-## ✅ Requisitos Obrigatórios
+#### Descrição
+Construa a lógica do jogo para selecionar uma palavra secreta aleatoriamente e receber palpites de letras do jogador.
 
-Seu jogo deve:
+#### Requisitos
+O programa concluído deve:
+
 - Selecionar palavras aleatoriamente de uma lista predefinida
-- Aceitar palpites de letras e mostrar o progresso atual (formato _ _ _)
-- Rastrear tentativas incorretas restantes
-- Encerrar quando a palavra for adivinhada ou as tentativas esgotarem
-- Exibir mensagens de vitória/derrota
+- Aceitar palpites de letras e mostrar o progresso atual com caracteres ocultos
+- Rastrear e exibir tentativas incorretas restantes
+- Evitar contabilizar o mesmo palpite incorreto mais de uma vez
+
+### 🛠️ Finalizar o fluxo de jogo e mensagens
+
+#### Descrição
+Adicione a condição de término do jogo e mensagens de resultado claras para o jogador.
+
+#### Requisitos
+O programa concluído deve:
+
+- Encerrar quando a palavra for completamente adivinhada
+- Encerrar quando as tentativas se esgotarem
+- Exibir mensagem de vitória se o jogador acertar a palavra
+- Exibir mensagem de derrota se as tentativas terminarem
