@@ -77,6 +77,20 @@
           "type": "txt"
         }
       ]
+    },
+    {
+      "id": "advanced-data-structures",
+      "title": "Advanced Data Structures in Python",
+      "description": "Implementar pilha, fila e grafo em Python usando classes e métodos claros.",
+      "path": "assignments/advanced-data-structures",
+      "dueDate": "2026-08-30",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
